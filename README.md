@@ -72,7 +72,10 @@ FileXp builds its own index of every file on your fixed drives. No add-ons are n
 - Copy, move, delete and recycle run through the Windows shell. You get the native progress and conflict dialogs, Undo, long paths and network shares, and the window never freezes.
 - Drag and drop works in and out, onto folders, tabs, the sidebar and breadcrumbs. Ctrl copies, Shift moves and Alt creates a shortcut.
 - The clipboard works with File Explorer in both directions. Paste an image or text to save it as a file.
-- Create new folders, files and shortcuts, rename, and batch rename (`Name (1)…` or `old => new`).
+- **Undo and redo** (Ctrl+Z / Ctrl+Y) for copy, move, rename, delete and new items.
+- **Rename in place** (F2): the name becomes editable right in the list, and Tab moves to the next file.
+- **Batch rename** several files: find and replace (with regex), add text, or number them with a format such as `Photo {n}`. A live preview flags conflicts before anything changes.
+- Create new folders, files and shortcuts, and duplicate items (Ctrl+D).
 - **Archives**, powered by 7-Zip when it's installed:
   - Extract to a folder or extract here. Supported formats include 7z, zip, rar, tar.gz/xz/bz2, iso and cab.
   - Add to .7z or .zip, test an archive, or open it in 7-Zip.
@@ -80,12 +83,25 @@ FileXp builds its own index of every file on your fixed drives. No add-ons are n
 - **Recycle Bin**: browse, restore, delete permanently and empty.
 - The full **native Windows context menu** is available (Shift+right-click or "Show more options").
 - Finder-style **colour tags**, pinned folders, tabs and multiple windows.
+- **Folder sizes**: calculate the size of every folder in the current view.
 
 ### Navigation
 - Breadcrumbs with Windows 7 chevron menus. Click the empty part of the bar to type a path, with autocomplete.
 - Back and forward history menus, plus the mouse back and forward buttons.
 - A sidebar with favourites, drives with capacity bars (USB drives appear live), the Recycle Bin and tags.
-- Light and dark themes follow Windows, and the tab bar doubles as the title bar.
+- **Command palette** (Ctrl+Shift+P) runs any command by name, and **Go to folder** (Ctrl+P) jumps to recent, pinned and typed paths with fuzzy matching.
+- **Quick filter** (Ctrl+Shift+F or `/`) narrows the current folder as you type, with wildcards and fuzzy matching.
+- Drag tabs to reorder them, reopen a closed tab with Ctrl+Shift+T, and pick up your tabs from last time.
+- The tab bar doubles as the title bar.
+
+### Make it yours
+Open **⋯ → Settings → Appearance**. Every change applies instantly.
+- **Theme**: follow Windows, or always light or dark.
+- **Accent colour**: your Windows accent, 12 presets, or any colour you type.
+- **Font and text size** (11–18 pt), with rows and menus scaling to match.
+- **Item spacing**: compact, normal or comfortable, plus alternating row colours and rounded or square corners.
+- Show or hide the sidebar, tags, preview pane, details pane and status bar.
+- Friendly dates ("Today at 9:41") and folders-first sorting, under Files and folders.
 
 ### Make it your default file explorer
 Open **⋯ → Settings → Make FileXp the default**. Folders, drives, **Win+E** and This PC then open in FileXp. The change applies to your user account only and needs no admin rights. **Restore Windows Explorer** undoes it, and so does uninstalling FileXp.
