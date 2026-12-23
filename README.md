@@ -46,10 +46,11 @@
 
 ## Features
 
-### Views (Ctrl+1…5)
+### Views (Ctrl+1…6)
 - **Columns**: Finder-style Miller columns showing the full path from This PC, with a preview column for the selected file. Use ←/→ to move between columns, and drag a column's edge to resize it (hold Alt to resize all).
 - **Icons**: a virtualized grid with live thumbnails for images, video, PDF and Office files. Use Ctrl+mouse wheel or the slider to set the size (32–256 px).
 - **Details**: sortable name, date, type and size columns. The columns adapt for search results, the Recycle Bin and This PC.
+- **Tree**: folders expand in place under their parent. Click the arrow or use →/← to open and close them, and Alt+click to open or close every folder at that level. The Name column widens to fit long names, and open folders update live.
 - **List** and **Gallery**: a compact list, or a large preview above a strip of thumbnails.
 
 ### Panes
@@ -84,6 +85,7 @@ FileXp builds its own index of every file on your fixed drives. No add-ons are n
 - The full **native Windows context menu** is available (Shift+right-click or "Show more options").
 - Finder-style **colour tags**, pinned folders, tabs and multiple windows.
 - **Folder sizes**: calculate the size of every folder in the current view.
+- **Size units**: show the Size column in Auto, Bytes, KB, MB or GB (**⋯ → Settings → Files and folders**).
 
 ### Navigation
 - Breadcrumbs with Windows 7 chevron menus. Click the empty part of the bar to type a path, with autocomplete.
@@ -102,6 +104,9 @@ Open **⋯ → Settings → Appearance**. Every change applies instantly.
 - **Item spacing**: compact, normal or comfortable, plus alternating row colours and rounded or square corners.
 - Show or hide the sidebar, tags, preview pane, details pane and status bar.
 - Friendly dates ("Today at 9:41") and folders-first sorting, under Files and folders.
+
+### Start with Windows
+FileXp can load quietly when you sign in, so new windows open almost instantly. The installer turns this on by default, and you can change it in **⋯ → Settings → General**. While it's on, closing the last window keeps FileXp ready in the background; **⋯ → Exit FileXP** closes it fully. It isn't available in the Microsoft Store version.
 
 ### Make it your default file explorer
 Open **⋯ → Settings → Make FileXp the default**. Folders, drives, **Win+E** and This PC then open in FileXp. The change applies to your user account only and needs no admin rights. **Restore Windows Explorer** undoes it, and so does uninstalling FileXp.
@@ -124,7 +129,7 @@ Open **⋯ → Settings → Make FileXp the default**. Folders, drives, **Win+E*
 
 | Keys | Action |
 |---|---|
-| Ctrl+1…5 | Icons / List / Details / Columns / Gallery |
+| Ctrl+1…6 | Icons / List / Details / Columns / Gallery / Tree |
 | Space | Quick Look |
 | Enter, Ctrl+Enter | Open, open in a new tab |
 | Alt+←/→/↑, Backspace | Back / Forward / Up |
