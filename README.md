@@ -94,6 +94,7 @@ FileXp builds its own index of every file on your fixed drives. No add-ons are n
 - **Command palette** (Ctrl+Shift+P) runs any command by name, and **Go to folder** (Ctrl+P) jumps to recent, pinned and typed paths with fuzzy matching.
 - **Quick filter** (Ctrl+Shift+F or `/`) narrows the current folder as you type, with wildcards and fuzzy matching.
 - **Pin tabs** (Ctrl+K, or right-click a tab) to keep them in front of all other tabs. Pinned tabs come back the next time FileXp starts.
+- **Always on top** (Ctrl+Shift+O, or the button next to Minimize) keeps a window above all others until you switch it off or close it.
 - Hide or show the sidebar with Ctrl+B or the button at the left of the toolbar.
 - Drag tabs to reorder them, reopen a closed tab with Ctrl+Shift+T, and pick up your tabs from last time.
 - The tab bar doubles as the title bar.
@@ -144,6 +145,7 @@ Open **⋯ → Settings → Make FileXp the default**. Folders, drives, **Win+E*
 | Ctrl+H | Show or hide hidden items |
 | Ctrl+B | Hide or show the sidebar |
 | Ctrl+K | Pin or unpin the tab |
+| Ctrl+Shift+O | Keep the window on top, or stop |
 | Alt+P, Alt+Shift+P | Preview pane, details pane |
 | Alt+Enter | Properties |
 
